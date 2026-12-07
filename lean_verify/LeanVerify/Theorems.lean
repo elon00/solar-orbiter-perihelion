@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms solar_orbiter_perihelion_reentrancy_blocked
+#print axioms solar_orbiter_perihelion_underpaid_rejected
+#print axioms solar_orbiter_perihelion_zero_owner_rejected
+#print axioms solar_orbiter_perihelion_mint_preserves_cap
+#print axioms solar_orbiter_perihelion_mint_conserves_supply_diff
+end LeanVerify
